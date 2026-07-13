@@ -8,9 +8,9 @@
     "node site/setup-github.mjs を実行すると、自動で正しい値に書き換わります。",
     "独自ドメインは未取得。取得したら customDomain と合わせてオーナーが設定する。"
   ],
-  "baseUrl": "https://seikouron.github.io",
+  "baseUrl": "https://seikouron.com",
   "_customDomain": "独自ドメイン。GitHub Pages に伝えるための CNAME ファイルを dist に書き出します。空なら書き出しません（未取得なので空のまま）。",
-  "customDomain": "",
+  "customDomain": "seikouron.com",
   "language": "ja",
   "footerNote": "このブログは学術論文・公的資料をもとに書いていますが、あなたの合格や成績を保証するものではありません。記事中の研究結果は、その試験の参加者に起きたことであり、あなたに同じことが起きると約束するものではありません。",
   "xUrl": "",
