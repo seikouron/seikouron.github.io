@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{HEAD_TITLE}}</title>
+<meta name="description" content="{{META_DESC}}">
+<link rel="canonical" href="{{CANONICAL}}">{{ROBOTS}}{{GOOGLE_VERIFY}}
+<meta property="og:type" content="{{OG_TYPE}}">
+<meta property="og:title" content="{{HEAD_TITLE}}">
+<meta property="og:description" content="{{META_DESC}}">
+<meta property="og:site_name" content="{{SITE_TITLE}}">
+<meta property="og:url" content="{{CANONICAL}}">
+{{OG_IMAGE}}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="{{ROOT}}assets/favicon.svg">
+<link rel="stylesheet" href="{{ROOT}}assets/style.css">
+{{JSONLD}}
+{{ANALYTICS}}
+{{ADSENSE}}
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ROOT}}index.html">
+      <span class="brand-name">{{SITE_TITLE}}</span>
+      <span class="brand-tagline">{{TAGLINE}}</span>
+    </a>
+    <nav class="site-nav">
+      <a href="{{ROOT}}index.html">記事</a>
+      <a href="{{ROOT}}about.html">このブログについて</a>
+      <a href="{{ROOT}}contact.html">お問い合わせ</a>
+{{NAV_MEMBERSHIP}}
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+{{CONTENT}}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="disclaimer">{{FOOTER_NOTE}}</p>
+    <p class="footer-links">
+      <a href="{{ROOT}}about.html">このブログについて</a>
+      <a href="{{ROOT}}contact.html">お問い合わせ</a>
+      <a href="{{ROOT}}privacy.html">プライバシーポリシー</a>
+{{FOOTER_MEMBERSHIP}}
+    </p>
+{{FOOTER_ELSEWHERE}}
+    <p class="copyright">&copy; {{YEAR}} {{SITE_TITLE}}</p>
+  </div>
+</footer>
+
+</body>
+</html>

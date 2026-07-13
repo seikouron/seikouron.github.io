@@ -1,0 +1,93 @@
+{
+  "title": "成功論",
+  "tagline": "勉強の「常識」を、論文までさかのぼって確かめるブログ。",
+  "description": "忘却曲線、検索練習、朝型・夜型。よく聞く勉強と学習法の常識を、一次情報（学術論文・公的資料）まで辿って確かめます。「ここまでは言えない」も正直に書きます。",
+  "author": "マスター",
+
+  "_baseUrl": [
+    "サイトの公開URL。GitHub Pages のデフォルトURL（https://<あなたのID>.github.io/<リポジトリ名>）。",
+    "node site/setup-github.mjs を実行すると、自動で正しい値に書き換わります。",
+    "独自ドメインは未取得。取得したら customDomain と合わせてオーナーが設定する。"
+  ],
+  "baseUrl": "https://example.github.io/seikouron",
+  "_customDomain": "独自ドメイン。GitHub Pages に伝えるための CNAME ファイルを dist に書き出します。空なら書き出しません（未取得なので空のまま）。",
+  "customDomain": "",
+  "language": "ja",
+  "footerNote": "このブログは学術論文・公的資料をもとに書いていますが、あなたの合格や成績を保証するものではありません。記事中の研究結果は、その試験の参加者に起きたことであり、あなたに同じことが起きると約束するものではありません。",
+  "xUrl": "",
+  "noteUrl": "",
+
+  "_hatenaUrl": "はてなブログ。全文は載せない（同じ本文が2か所にあると Google はどちらか一方しか出さない）。",
+  "hatenaUrl": "",
+  "_askUrl": "読者からの質問を受けるフォームのURL（Googleフォーム等）。空のあいだは、質問箱の枠がサイトに出ません。",
+  "askUrl": "",
+  "_analyticsToken": "Cloudflare Web Analytics のトークン。Cookieを使わないので同意バナーが要りません。空なら計測タグを出しません。",
+  "analyticsToken": "",
+
+  "_googleSiteVerification": [
+    "Google Search Console の所有権確認（HTMLタグ方式）のコード。",
+    "content=\"...\" の中身だけを入れます。空なら何も出しません。"
+  ],
+  "googleSiteVerification": "",
+
+  "_book": [
+    "本（Kindle）の設定は site/books.json（台帳）にあります。",
+    "発売されたら、その巻の amazonUrl にURLを入れてください（オーナーだけが行う）。",
+    "入れるまで、サイトに本は一切出ません。"
+  ],
+  "_membership": [
+    "メンバーシップ（支援型）。記事は全部無料のままで、「この検証を続けてほしい」という支援を月額で受け取る。",
+    "",
+    "plans の url が1つも入っていないあいだは、メンバーシップのページも導線も一切出ません。",
+    "url を入れるのはオーナーだけ（金の出口を勝手に開けない）。",
+    "",
+    "必要なもの:",
+    "  1. legalName    … 戸籍上の本名（特定商取引法で表示が義務。屋号・ペンネーム不可）",
+    "  2. contactEmail … 問い合わせ先。住所と電話は「請求があれば開示」で省略できるが、連絡先は要る",
+    "  3. plans[].url  … Stripe の「支払いリンク（Payment Link）」のURL。毎月の定期課金で作る",
+    "  4. MEMBER_TOKEN … メンバーのページのURL。auto/.env に書く（公開リポジトリに置かない）"
+  ],
+  "membership": {
+    "legalName": "",
+    "contactEmail": "",
+    "_voteUrl": "「次に調べるテーマ」への投票フォーム（Googleフォーム）。空なら投票の枠は出ない。",
+    "voteUrl": "",
+    "plans": [
+      {
+        "name": "応援",
+        "price": 300,
+        "note": "見返りはありません。記事は全部無料のままです。この検証が来月も続くための費用です。",
+        "url": ""
+      },
+      {
+        "name": "購読",
+        "price": 980,
+        "note": "上記に加えて、メンバーのページ（次に出る記事・記事にならなかった検証メモ・次に調べるテーマへの投票）",
+        "url": ""
+      }
+    ]
+  },
+  "_ads": [
+    "広告（Google AdSense）。2段構えにしてある。",
+    "",
+    "  adsenseClientId … 審査用のコード。<head> に入る。これだけでは広告は出ない。",
+    "                    ただし Cookie は使われるので、プライバシーポリシーの開示文はここでONになる。",
+    "",
+    "  showAdUnits ……… 実際の広告枠。true にした瞬間、記事末尾に広告が出る。",
+    "                    **管理画面でカテゴリのブロック設定を全部済ませてから true にすること。**",
+    "                    順番を逆にすると、検証した業界の広告が検証記事の横に出る。",
+    "",
+    "どちらもオーナーだけが設定する。手順: ①IDを入れる → ②審査に出す → ③通ったらブロック設定 → ④showAdUnits を true"
+  ],
+  "ads": {
+    "adsenseClientId": "",
+    "showAdUnits": false,
+    "blockedCategories": [
+      "教育・資格スクール（Education）",
+      "情報商材・自己啓発セミナー",
+      "金融商品・投資（Financial services）",
+      "サプリメント・スマートドラッグ（Drugs & supplements）"
+    ],
+    "blockedAdvertisers": []
+  }
+}
