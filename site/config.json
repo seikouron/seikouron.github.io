@@ -3,33 +3,29 @@
   "tagline": "勉強の「常識」を、論文までさかのぼって確かめるブログ。",
   "description": "忘却曲線、検索練習、朝型・夜型。よく聞く勉強と学習法の常識を、一次情報（学術論文・公的資料）まで辿って確かめます。「ここまでは言えない」も正直に書きます。",
   "author": "マスター",
-
   "_baseUrl": [
     "サイトの公開URL。GitHub Pages のデフォルトURL（https://<あなたのID>.github.io/<リポジトリ名>）。",
     "node site/setup-github.mjs を実行すると、自動で正しい値に書き換わります。",
     "独自ドメインは未取得。取得したら customDomain と合わせてオーナーが設定する。"
   ],
-  "baseUrl": "https://example.github.io/seikouron",
+  "baseUrl": "https://seikouron.github.io",
   "_customDomain": "独自ドメイン。GitHub Pages に伝えるための CNAME ファイルを dist に書き出します。空なら書き出しません（未取得なので空のまま）。",
   "customDomain": "",
   "language": "ja",
   "footerNote": "このブログは学術論文・公的資料をもとに書いていますが、あなたの合格や成績を保証するものではありません。記事中の研究結果は、その試験の参加者に起きたことであり、あなたに同じことが起きると約束するものではありません。",
   "xUrl": "",
   "noteUrl": "",
-
   "_hatenaUrl": "はてなブログ。全文は載せない（同じ本文が2か所にあると Google はどちらか一方しか出さない）。",
   "hatenaUrl": "",
   "_askUrl": "読者からの質問を受けるフォームのURL（Googleフォーム等）。空のあいだは、質問箱の枠がサイトに出ません。",
   "askUrl": "",
   "_analyticsToken": "Cloudflare Web Analytics のトークン。Cookieを使わないので同意バナーが要りません。空なら計測タグを出しません。",
   "analyticsToken": "",
-
   "_googleSiteVerification": [
     "Google Search Console の所有権確認（HTMLタグ方式）のコード。",
     "content=\"...\" の中身だけを入れます。空なら何も出しません。"
   ],
   "googleSiteVerification": "",
-
   "_book": [
     "本（Kindle）の設定は site/books.json（台帳）にあります。",
     "発売されたら、その巻の amazonUrl にURLを入れてください（オーナーだけが行う）。",
